@@ -1,0 +1,13 @@
+{
+  "id": "jumppark",
+  "name": "Jump Park",
+  "version": "1.0.0",
+  "author": "dufsao189",
+  "description": "A race map made with Half Grip MapKit: a 1.6 km jump circuit on dusty flats. Kicker ramps on a crest, a gap jump over explosive barrels, and banked hairpins with barriers round the outside, all on half grip. Needs MapKit 1.0.1 or newer.",
+  "icon": "icon.png",
+  "requires": [
+    "mapkit"
+  ],
+  "gameVersion": "0.419",
+  "tools": "1.0.6"
+}
